@@ -1,0 +1,1 @@
+<tr><td><a href="$THREAD_URL$-1">$THREAD_TITLE$</a><h6>Добавлено в раздел: <a href="$FORUM_URL$" style="color:#000">$FORUM$</a></h6></td><td class="topics">$REPLIES$</td></tr>

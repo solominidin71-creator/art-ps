@@ -1,0 +1,1 @@
+<a href="$PROFILE_URL$" class="$CLASS$">$USERNAME$</a>,

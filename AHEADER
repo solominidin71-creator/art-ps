@@ -1,0 +1,40 @@
+<div id="header"><?if($USERNAME$='-SAM-' & $USER_AGENT_PDA$)?>
+<meta name="viewport" content="width=device-width, initial-scale=0.616" /><?endif?>
+<div id="header_h">
+<div class="header_h"><div class="header_h"><div class="header_h">
+<!-- Горизонтальное меню -->
+<ul class="reset hmenu lcol">
+<li><div id="id_1"><a href="/"><span>Главная</span></a></div></li>
+<li><div id="id_2"><a href="/forum/"><span>Форум</span></a></div></li>
+<li><div id="id_3"><a href="/news/"><span>Уроки Photoshop'a</span></a></div></li>
+<li><div id="id_4"><a href="/load/"><span>Файлы</span></a></div></li>
+</ul>
+<ul class="reset hmenu rcol">
+<li><div id="id_5"><!--noindex--><a href="javascript:void(0);" rel="nofollow" onclick="$(this).attr('rel','sidebar').attr('href',location.href).attr('title',document.title);return bookmark(this)"><span>Добавить в избранное</span></a>
+<script>function bookmark(){if(document.all&&!window.opera)window.external.AddFavorite('https://art-ps.ru','ART-PS.RU');}</script><!--/noindex--></div></li>
+<li><div id="id_6"><a href="<?if($RSS_LINK$)?>$RSS_LINK$<?else?>/load/rss<?endif?>"><span>RSS лента</span></a></div></li>
+</ul>
+<!-- /Горизонтальное меню -->
+</div></div></div>
+</div><!-- /header_h -->
+<div id="header_c">
+<div id="header_c_l">
+<a title="ART-PS.RU" href="/"><img src="/img/spacer.gif" alt="ART-PS.RU" /></a>
+</div><!-- /header_c_l -->
+ <!--noindex-->
+<div id="header_c_r">
+<div class="banner_bg"><a title="Заказать рекламу" href="/forum/53-823-1" rel="nofollow"><img border="0" src="/img/468x60.png" alt="Banner 468x60" /></a></div>
+<div class="profile_btn"><?if($USER_LOGGED_IN$)?>
+<div class="fbutton"><a href="<?substr($PERSONAL_PAGE_LINK$,0,0)?>/index/8" rel="nofollow" target="_blank"><span>Профиль</span></a></div>
+<div class="fbutton"><a href="<?substr($LOGOUT_LINK$,0,0)?>javascript://" rel="nofollow" onclick="if (confirm('Вы действительно хотите выйти?')) {alert('Счастливого пути Вам.');location.href='/index/10';} else {alert('Спасибо, что остались с нами!')}"><span>Выход</span></a></div><?else?>
+<div class="fbutton"><a href="<?substr($REGISTER_LINK$,0,0)?>/index/3" rel="nofollow"><span>Регистрация</span></a></div>
+<div class="fbutton"><a href="<?substr($LOGIN_LINK$,0,0)?>/index/1" rel="nofollow"><span>Вход</span></a></div><?endif?><?if($SEARCH_FORM$)?>
+<div class="fbutton"><a href="javascript://" rel="nofollow search" onclick="new _uWnd('Search','Поиск по сайту',450,150,{align:'left',closeonesc:1,min:0,max:0},{url:'/index/45'})"><span>Поиск</span></a></div><?endif?>
+</div>
+<div class="banner_btn">
+<div class="fbutton"><a href="/forum/53-823-1" rel="nofollow"><span>Заказать рекламу</span></a></div>
+</div>
+</div><!-- /header_c_r -->
+ <!--/noindex-->
+</div><!-- /header_c -->
+</div><div class="clear"></div>

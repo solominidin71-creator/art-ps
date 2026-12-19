@@ -1,0 +1,43 @@
+<?if!($USERNAME$='-SAM-' and $USER_LOGGED_IN$ && $GROUP_ID$='4')?><?if($PAGE_ID$='entry' || $PAGE_ID$='threadpage' || $PAGE_ID$='usermess' || $PAGE_ID$='recentposts')?><!--Убираем перенаправление u.to--><script>document.addEventListener("DOMContentLoaded",()=>{const links=document.querySelectorAll('<?if($MODULE_ID$='forum')?>.ucoz-forum-post <?endif?>a[href*="//u.to"].link');links.forEach(link=>{const{title,href}=link;if(title&&title!==href){link.href=`/go?${title}`;link.title=`Без перехода на ${href}`}})})</script><!--/Убираем перенаправление u.to--><?endif?><?endif?>
+<?if($MODULE_NAME$='Команды - Форум')?><script type="text/javascript">
+$('img[title="Обычная тема"], img[title="Горячая тема"]').attr({"src":"/clans/noimage.png","title":"Иконка отсутствует"}).css("opacity","0.3");
+</script><?endif?>
+<?if($MODULE_ID$!="forum")?><table width="100%" valign="bottom"><tr><td width="640px">
+</td><?if($USER_AGENT_PDA$)?><tr><td colspan="2"<?else?><td<?endif?> width="440px">
+<div class="footer_menu">
+<ul class="reset">
+<li><div><a href="/" rel="home">Главная</a></div></li>
+<li><div><a href="/forum/" rel="help">Форум</a></div></li>
+<li><div><a href="/sitemap.xml" rel="index">Карта страниц</a></div></li>
+<li><div><a href="/sitemap-forum.xml" rel="index">Карта страниц форума</a></div></li>
+<li><div><a href="#up" rel="nofollow" onclick="javascript:$('html, body').animate({ scrollTop: $('html').offset().top}, 1100 ); return false">Вверх</a></div></li>
+</ul>
+</div>
+</td></tr></table><?endif?>
+<!--noindex-->
+<div id="footer">
+<div class="footer"><div class="footer"><div class="footer">
+<div id="footer_l">
+<span>Дизайн принадлежит администрации сайта <b><a href="/">ART-PS.RU</a></b></span>
+$POWERED_BY$
+</div>
+<div class="footer_counters">
+<ul class="reset"><?substr(
+<!--<li><a href="#" rel="nofollow"><img src="/img/88x31.png" width=88 height=31 border=0 alt="Banner 88x31" /></a></li>-->,0,0)?>
+<li><a href="/go?https://webmaster.yandex.ru/siteinfo/?site=art-ps.ru" rel="nofollow" target="_blank"><img src="//yandex.<?if($USER_COUNTRY$='UA')?>com<?else?>ru<?endif?>/cycounter?art-ps.ru&theme=dark&lang=ru" style="border:0<?substr(/*;border-radius:8px*/,0,0)?>" height="31" width="88" alt="Иконка ИКС" /></a></li>
+<li><!--LiveInternet counter--><a href="/go?https://www.liveinternet.ru/click"
+target="_blank"><img id="licnt024C" width="88" height="31" style="border:0" 
+title="LiveInternet: показано число просмотров за 24 часа, посетителей за 24 часа и за сегодня"
+src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+alt=""/></a><script>(function(d,s){d.getElementById("licnt024C").src=
+"https://counter.yadro.ru/hit?t16.11;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script><!--/LiveInternet--></li>
+</ul>
+</div>
+</div></div></div>
+</div>
+<!--/noindex-->
+<?if($USER_LOGGED_IN$ and $IS_NEW_PM$ || $UNREAD_PM$)?><?ifnot($USERNAME$='-SAM-')?><!--Новые ЛС в Ajax--><script type="text/javascript">function tMess(n){var a=[' новое сообщение',' новых сообщения',' новых сообщений'];return a[n%10==1&&n%100!=11?0:n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?1:2]}; function getPM(){$.get("/index/14",function(a){var s=$("b.unread",a).size();if (s) {var n=tMess(s),all=[],leg=(s==1)?'Сообщение':'Сообщения';$("b.unread",a).each(function(){var title = $(this).html(), href = $(this).parent().attr("href"); all.push('» <a href="'+href+'">'+title+'</a>');}); new _uWnd('ls','Новые ЛС',250,120,{icon:'/images/message.png',align:'left'},'<center>Вам пришло '+s+n+'!</center><br /><fieldset><legend>'+leg+'</legend>'+all.join("<br />")+'</fieldset>');}});setTimeout(getPM,100000)};getPM();</script><!--/Новые ЛС в Ajax--><?endif?><?endif?>

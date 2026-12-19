@@ -1,0 +1,141 @@
+<?if($MYINF_1$)?><div class="inf">
+ <div class="inf-title"><span>Последние ответы с форума</span></div>
+ <div class="inf-content">
+ <table class="inf-table">
+ <tr>
+ <td>Форум</td>
+ <td align="center">Ответы</td>
+ </tr>
+ $MYINF_1$
+ </table>
+ </div>
+ <div class="inf-bottom"></div>
+</div>
+<?endif?>
+<div class="menu">
+ <div class="menu-title"><span>Навигация</span></div>
+ <div class="menu-content">
+ <ul>
+<li><a href="/load/psd/shapki_youtube/21">Шапки для YouTube</a></li>
+<li><a href="/load/psd/prevju_dlja_video/22">Превью для видео</a></li>
+<li><a href="/forum/58">Заказ графики</a></li>
+<li><a href="/load/vse_dlja_dizajnera/shrifty/26">Шрифты</a></li>
+<li><a href="/forum/34">Конкурсы</a></li>
+<li><a href="/forum/6">Вакансии</a></li>
+<li><a href="/forum/">Форум</a></li>
+<li><a href="/load/">Файлы</a></li>
+<li><a href="/forum/53">Реклама</a></li>
+ </ul>
+ </div>
+ <div class="menu-bottom"></div>
+ 
+</div>
+<!--noindex--><?if($CHAT_BOX$)?>
+<div class="chat">
+ <div class="chat-title"><span>Мини-чат</span></div>
+ <div class="chat-content">
+$CHAT_BOX$
+ </div>
+ <div class="chat-bottom"></div>
+</div>
+<?endif?>
+<!--Два баннера с фотошоп и ае-->
+<div class="modern-ads-wrapper">
+
+<a href="javascript://" rel="nofollow" onclick="window.open('/go?https://yadi.sk/d/v1vTynyv8psnRA');return false" title="Скачать Adobe Photoshop 2026 с сайта ART-PS.RU" class="btn-modern-banner bg-ps">
+ <div class="banner-text-side">
+ <div class="banner-title-text">Скачать Adobe Photoshop 2026 v27.6.0.11</div>
+ <div class="banner-sub-text">Download from Yandex.Disk</div>
+ </div>
+ <div class="banner-info-side">
+ <span class="weight-text">Размер файла: 4,37 ГБ</span>
+ <span class="action-text">Скачать с Art-PS.Ru</span>
+ </div>
+ </a>
+
+ <a href="javascript://" rel="nofollow" onclick="window.open('/go?https://yadi.sk/d/v1vTynyv8psnRA');return false" title="Скачать Adobe After Effects 2026 с сайта ART-PS.RU" class="btn-modern-banner bg-ae">
+ <div class="banner-text-side">
+ <div class="banner-title-text">Скачать Adobe After Effects 2026 v26.2.1.2 </div>
+ <div class="banner-sub-text">Download from Yandex.Disk</div>
+ </div>
+ <div class="banner-info-side">
+ <span class="weight-text">Размер файла: 3,44 ГБ</span>
+ <span class="action-text">Скачать с Art-PS.Ru</span>
+ </div>
+ </a>
+
+</div><!--/-->
+
+<?if($CATEGORIES$)?><!--/noindex-->
+<div class="cat">
+ <div class="cat-title"><span><?if($MODULE_NAME$='Интернет-магазин')?>Корзина заказов<?else?>Категории<?endif?></span></div>
+ <div class="cat-content">
+ <?if($MODULE_NAME$='Интернет-магазин')?>$BASKET$<?else?>$CATEGORIES$<?endif?>
+ </div>
+ <div class="cat-bottom"></div>
+</div>
+<!--noindex--><?else?><?if($MYINF_4$)?>
+<div class="cat">
+ <div class="cat-title"><span>Новые пользователи</span></div>
+ <div class="cat-content">
+ <div style="margin-left:17px">
+$MYINF_4$
+ </div>
+ </div>
+ <div class="cat-bottom"></div>
+</div>
+<?endif?><?else?><?endif?>
+
+<div class="stat">
+ <div class="stat-title"><span>Статистика</span></div>
+ <div class="stat-content"><?if($USER_LOGGED_IN$)?>
+ <!--<p class="counters">
+<?if($COUNTER$ && $USER_ID$='0')?><?substr(
+<!--cy-pr.com--><a title="Анализ сайта art-ps.ru" href="/go?https://www.cy-pr.com/a/art-ps.ru" rel="nofollow" target="_blank"><img src="https://www.cy-pr.com/e/art-ps.ru_2_10.129.165.gif" border="0" width="88" height="31" alt="Seo анализ сайта" /></a><!--/cy-pr.com-->,0,0)?><?if($COUNTER$)?> &nbsp;&nbsp;
+$COUNTER$<?endif?><?else?><?endif?>
+ </p>--><?endif?><?if($MYINF_2$)?>
+$MYINF_2$<?endif?><?if($ONLINE_COUNTER$)?>
+ <p class="online">
+ <div style="margin-left:7px;margin-right:5px;color:#0082a8">
+$ONLINE_COUNTER$
+ <br />
+ $ONLINE_USERS_LIST$
+ </div></p>
+ <p class="online">
+ Сегодня нас посетили: <b id="usNaN">?</b> user's
+<script>$('#usNaN').after(function(){
+$.get('/index/62-2', function(numUs){$("#usNaN").text( $('a',$('cmd[p="content"]',numUs).text()).size());});
+})</script><?if($MYINF_3$)?>
+ <div style="margin-left:7px;margin-right:5px;color:#0082a8">
+ $MYINF_3$
+ </div><?endif?>
+ </p><?endif?>
+ </div>
+ <div class="stat-bottom"></div>
+</div>
+
+<div class="cat">
+</div>
+<div class="ads">
+</div>
+
+<div class="inf">
+ <div class="inf-title"><span>Партнеры сайта</span></div>
+ <div class="inf-content">
+<center>
+ <a title="Стань партнером" href="/forum/53-941-1" rel="nofollow" target="_blank"><img src="/img/88x31.png" width=88 height=31 border=0 alt="Banner 88x31" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+ <a title="Стань партнером" href="/forum/53-941-1" rel="nofollow" target="_blank"><img src="/img/88x31.png" width=88 height=31 border=0 alt="Banner 88x31" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+ <a title="Стань партнером" href="/forum/53-941-1" rel="nofollow" target="_blank"><img src="/img/88x31.png" width=88 height=31 border=0 alt="Banner 88x31" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+ <a title="Стань партнером" href="/forum/53-941-1" rel="nofollow" target="_blank"><img src="/img/88x31.png" width=88 height=31 border=0 alt="Banner 88x31" /></a>
+<?substr(<!--<hr />
+ <a title="Стань партнером" href="/forum/53-941-1" rel="nofollow" target="_blank"><img src="/img/88x31.png" width=88 height=31 border=0 alt="Banner 88x31" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+ <a title="Стань партнером" href="/forum/53-941-1" rel="nofollow" target="_blank"><img src="/img/88x31.png" width=88 height=31 border=0 alt="Banner 88x31" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+ <a title="Стань партнером" href="/forum/53-941-1" rel="nofollow" target="_blank"><img src="/img/88x31.png" width=88 height=31 border=0 alt="Banner 88x31" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+ <a title="Стань партнером" href="/forum/53-941-1" rel="nofollow" target="_blank"><img src="/img/88x31.png" width=88 height=31 border=0 alt="Banner 88x31" /></a>
+-->,0,0)?><hr />
+<div align="center" style="display:block;width:240px;height:19px;line-height:22px;overflow:hidden;margin:0 auto;background-color:gold;border:1px outset #202020"><a href="/go?https://nick-name.ru/nickname/id1726661/" rel="nofollow" target="_blank"><img src="//nick-name.ru/img.php?nick=Art-PS.ru&sert=2" alt="Никнейм Art-PS.ru зарегистрирован!" border="0" /></a></div>
+</center>
+ </div>
+ <div class="inf-bottom"></div>
+</div>
+<!--/noindex--><br /><br /><br /><br />

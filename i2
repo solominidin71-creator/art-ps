@@ -1,0 +1,7 @@
+<p class="data">
+ Зарегистрировано: <b>$ALL_USERS$</b><br />
+ За месяц: <b>$30DAYS$</b><br />
+ За неделю: <b>$7DAYS$</b><br />
+ Вчера: <b>$YESTERDAY$</b><br />
+ Сегодня: <b>$TODAY$</b><br />
+</p>
